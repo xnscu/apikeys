@@ -14,5 +14,6 @@
     "dev": "nodemon --watch node.mjs --watch src/*.mjs node.mjs"
   },
   "name": "apikeys",
+  "license": "SEE LICENSE IN LICENSE",
   "version": "0.1.0"
 }
